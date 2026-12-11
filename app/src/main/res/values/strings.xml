@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SOAP Comptes</string>
+    <string name="accounts_title">Mes comptes</string>
+    <string name="add_account">Nouveau compte</string>
+    <string name="delete_account">Supprimer</string>
+    <string name="balance_hint">Solde (DH)</string>
+    <string name="account_type">Type de compte</string>
+    <string name="current_account">COURANT</string>
+    <string name="savings_account">EPARGNE</string>
+    <string name="empty_accounts">Aucun compte disponible.</string>
+    <string name="server_error">Impossible de contacter le service SOAP.</string>
+    <string name="loading_accounts">Chargement des comptes…</string>
+    <string name="account_count">%1$d compte(s) chargé(s)</string>
+    <string name="account_number">Compte n° %1$s</string>
+    <string name="balance_value">%1$.2f DH</string>
+    <string name="create">Créer</string>
+    <string name="cancel">Annuler</string>
+    <string name="invalid_balance">Saisissez un solde positif ou nul.</string>
+    <string name="account_created">Compte créé.</string>
+    <string name="delete_title">Supprimer le compte</string>
+    <string name="delete_confirmation">Supprimer le compte n° %1$d ?</string>
+    <string name="account_deleted">Compte supprimé.</string>
+    <string name="account_not_found">Ce compte n’existe plus.</string>
+    <string name="server_error_detail">Service SOAP : %1$s</string>
+</resources>
